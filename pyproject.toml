@@ -29,7 +29,7 @@ build-backend = "setuptools.build_meta"
 include = ["py_local_git_pull*"]
 
 [dependency-groups]
-dev = ["ruff>=0.15.5", "pytest>=9.0.2"]
+dev = ["ruff>=0.15.5", "pytest>=9.0.3"]
 
 [tool.ruff]
 target-version = "py313"
